@@ -1,0 +1,2 @@
+-- Schema hardening for this database is provided by migration 20261127005000.
+-- This no-op migration preserves compatibility with the existing migration history.

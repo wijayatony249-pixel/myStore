@@ -1,0 +1,117 @@
+.page{--ink:#060b0a;--leaf:#594535;--paper:#f7f5f1;--amber:#e89208;--line:#e9e3da;
+  background:var(--paper);color:var(--ink);min-height:100vh;
+  font-family:var(--font-manrope),system-ui,sans-serif;font-size:1rem;line-height:1.6}
+.page h1,.page h2,.page h3{letter-spacing:-.02em;line-height:1.15;margin:0}
+.nav{display:flex;align-items:center;justify-content:space-between;
+  max-width:1120px;margin:0 auto;padding:1.25rem 1.5rem}
+.brand{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.2rem}
+.brand i{color:var(--leaf);font-size:1.4rem}
+.navLinks{display:flex;align-items:center;gap:1.5rem;font-weight:500}
+.navLinks a{color:inherit;text-decoration:none}
+.navLinks a:hover{color:var(--leaf)}
+.btnSolid,.btnGhost,.btnAmber{display:inline-block;padding:.7rem 1.35rem;border-radius:.6rem;
+  font-weight:700;text-decoration:none;transition:transform .15s,background .15s}
+.navLinks .btnSolid{padding:.5rem 1.1rem;color:#fff}
+.btnSolid{background:var(--leaf);color:#fff}
+.btnSolid:hover{background:#403021;color:#fff}
+.btnGhost{border:1.5px solid var(--ink);color:var(--ink)}
+.btnGhost:hover{background:var(--ink);color:#fff}
+.btnAmber{background:var(--amber);color:var(--ink)}
+.btnAmber:hover{background:#f0a82a;color:var(--ink)}
+.btnSolid:focus-visible,.btnGhost:focus-visible,.btnAmber:focus-visible,.navLinks a:focus-visible{
+  outline:3px solid var(--amber);outline-offset:2px}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;
+  max-width:1120px;margin:0 auto;padding:3rem 1.5rem 5rem}
+.heroText h1{font-size:clamp(2.4rem,5.2vw,3.9rem);font-weight:800;max-width:14ch}
+.heroText p{font-size:1.15rem;max-width:46ch;margin:1.5rem 0 2rem;color:#625b52}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+
+.receiptWrap{display:flex;justify-content:center;padding:1.5rem;
+  background:var(--ink);border-radius:1.25rem}
+.receipt{width:100%;max-width:320px;background:#fff;color:#111;padding:1.5rem 1.25rem 1.75rem;
+  font-family:"Courier New",Courier,monospace;font-size:.85rem;
+  --zig:radial-gradient(circle at 8px 0,transparent 6px,#000 6.5px);
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,
+    radial-gradient(circle at 8px 8px,transparent 6px,#000 6.5px) bottom/16px 8px repeat-x;
+  mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,
+    radial-gradient(circle at 8px 8px,transparent 6px,#000 6.5px) bottom/16px 8px repeat-x;
+  animation:print 1.4s steps(14,end) .2s both}
+@keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.rHead{text-align:center;border-bottom:1px dashed #111;padding-bottom:.75rem;margin-bottom:.75rem}
+.rHead strong{display:block;font-size:1.1rem}
+.rList{list-style:none;margin:0;padding:0 0 .75rem;border-bottom:1px dashed #111}
+.rList li{display:flex;justify-content:space-between;gap:1rem;padding:.25rem 0}
+.rList small{display:block;color:#666}
+.rSum{margin:.75rem 0 0}
+.rSum div{display:flex;justify-content:space-between;padding:.1rem 0}
+.rSum dt,.rSum dd{margin:0;font-weight:400}
+.rTotal{font-weight:700!important;font-size:1.05rem}
+.rFoot{text-align:center;margin:1rem 0 0;color:#666;font-size:.75rem}
+
+.features,.roles{max-width:1120px;margin:0 auto;padding:4rem 1.5rem}
+.features{display:grid;grid-template-columns:1fr 1.3fr;gap:3rem;border-top:1px solid var(--line)}
+.features h2,.roles h2{font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:800}
+.features h2{max-width:14ch;position:sticky;top:2rem;align-self:start}
+.features ul{list-style:none;margin:0;padding:0}
+.features li{display:flex;gap:1.25rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.features li:first-child{padding-top:0}
+.features li>i{font-size:1.6rem;color:var(--leaf);flex-shrink:0}
+.features h3{font-size:1.2rem;font-weight:700}
+.features p{margin:.4rem 0 0;color:#625b52;max-width:52ch}
+
+.roleGrid{display:grid;grid-template-columns:1.2fr 1fr;gap:1.25rem;margin-top:2rem}
+.roleGrid article{padding:2rem;border-radius:1.25rem}
+.roleGrid h3{font-size:1.5rem;font-weight:800}
+.roleGrid p{margin:.25rem 0 1.25rem;opacity:.8}
+.roleGrid ul{margin:0;padding-left:1.1rem;display:grid;gap:.4rem}
+.roleAdmin{background:var(--ink);color:#fff}
+.roleKasir{background:#fff;border:1.5px solid var(--line)}
+
+.final{background:var(--leaf);color:#fff;text-align:center;padding:4.5rem 1.5rem;
+  display:flex;flex-direction:column;align-items:center;gap:1.75rem}
+.final h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:800}
+.footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;
+  max-width:1120px;margin:0 auto;padding:1.5rem;font-size:.875rem;color:#746b60}
+
+@media (max-width:900px){
+  .hero,.features,.roleGrid{grid-template-columns:1fr}
+  .features h2{position:static}
+  .navLinks a:not(.btnSolid){display:none}
+}
+@media (prefers-reduced-motion:reduce){.receipt{animation:none}}
+
+
+.showcase {
+  position: relative;
+  padding: 1.15rem;
+  border-radius: 1.5rem;
+  background: #eae4d9;
+  border: 1px solid #ded5c7;
+  box-shadow: 0 28px 70px rgba(54, 42, 27, .12);
+  transform: rotate(1deg);
+}
+.showcaseTop,.showcaseFoot {
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  color:#766b5e;font-size:.65rem;font-weight:800;letter-spacing:.12em;
+}
+.showcaseLive {display:flex;align-items:center;gap:.4rem;color:#a45432}
+.showcaseLive i {width:7px;height:7px;border-radius:50%;background:#e89208;display:inline-block}
+.showcaseFeature {position:relative;margin-top:1rem;overflow:hidden;border-radius:1rem}
+.showcaseFeature :global(.product-visual) {min-height:320px}
+.showcaseFeatureCaption {
+  position:absolute;left:1.2rem;bottom:1.1rem;display:flex;flex-direction:column;gap:.2rem;
+  color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.35)
+}
+.showcaseFeatureCaption span {font-size:.62rem;font-weight:800;letter-spacing:.14em}
+.showcaseFeatureCaption strong {font-size:1.35rem;letter-spacing:-.04em}
+.showcaseMiniGrid {display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:.75rem}
+.showcaseMiniGrid article {min-width:0;padding:.55rem;background:#f7f5f1;border-radius:.85rem}
+.showcaseMiniGrid :global(.product-visual) {min-height:110px;border-radius:.55rem}
+.showcaseMiniGrid article>span {display:block;padding:.45rem .15rem .1rem;color:#655747;font-size:.76rem;font-weight:750}
+.showcaseFoot {padding:.9rem .15rem .1rem;font-size:.58rem}
+.showcaseFoot strong {color:#a45432}
+@media(max-width:900px) {
+  .showcase {max-width:560px;margin:0 auto;transform:none}
+  .showcaseFeature :global(.product-visual) {min-height:260px}
+}
